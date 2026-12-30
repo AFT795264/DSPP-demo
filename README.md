@@ -1,18 +1,23 @@
-# Data Science Project: Repair Cafe Products
+# Data Science Project: Repair Cafe
 
-Brief description of what this project does and its business impact.
+Growing levels of global consumption and an economic system that encourages people to continually purchase and replace products have intensified concerns regarding the environmental sustainability of consumer products. This project uses repair cafe data to investigate the factors that influence the likelihood of a product being repaired. These indicators can help identify the likelihood that a product can be repaired and inform decisions concerning repair prioritization. The 
+
 
 ## Overview
-- **Objective**: What problem does this solve?
-- **Dataset**: What data sources were used?
-- **Methods**: What techniques/algorithms were applied?
-- **Results**: Key findings and outcomes
+- **Objective**: This project seeks to address the issue of unsustainable consumption by examining the factors that influence the likelihood of a product being repaired. Understanding these factors is essential for identifying opportunities to encourage repair rather than replacement. This could challenge the mindset that products need replaced and inform repair prioritisation.
+
+- **Dataset**: Data was extracted from the RepairMonitor website which is a online tool that enables repair cafes to easily monitor received products and whether they were repaired or not. Extracted data was in the form of a single Microsoft worksheet. 
+
+- **Methods**: What techniques/algorithms were applied? Logistic regression was used to examine the relationships between product factors and the likelihood of repair.
+
+  
+- **Results**: Analysis identified that the repairability of products, category, and brand are important predictors for repair success. The model achieved an accuracy of 78% and an ROC-AUC score of 0.82, demonstrating the models success at distinguishing between successful and unsuccessful repairs. 
   
 ## Technical Details
 
-- **Languages**: Python, SQL, etc.
-- **Libraries**: pandas, scikit-learn, matplotlib, etc.
-- **Tools**: Jupyter, Power BI, etc.
+- **Languages**: Python.
+- **Libraries**: pandas, scikit-learn, numpy, seaborn, matplotlib.
+- **Tools**: Jupyter.
   
 ## Structure
 
@@ -26,8 +31,15 @@ Brief description of what this project does and its business impact.
 2. Install dependencies: `pip install -r requirements.txt`
 3. Run the main notebook: `jupyter notebook analysis.ipynb`
 
-## Key Findings- Summarise main insights- Include visualisations where appropriate- Highlight business impact
-## Future Work- Potential improvements- Additional analyses to explore
+## Key Findings
+- Summarise main insights
+- Include visualisations where appropriate
+- Highlight business impact
+ 
+## Future Work
+- Potential improvements
+- - Additional analyses to explore
+
 ## Contact
 Your Name - [@your_linkedin](linkedin_url) - your.email@my.bpp.com
 
