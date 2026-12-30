@@ -15,6 +15,8 @@ Growing levels of global consumption and an economic system that encourages peop
 ## Key Findings
 - **Strong relationship between repairability and repair success**: Product repairability was investigated as a potential predictor of repair success. The analysis aimed to establish whether products considered easier to repair demonstrated a greater likelihood of successful repair outcomes. Understanding this relationship could provide valuable insights into the importance of repair-friendly product design.
 
+- ![Graph](/images/repair_graph_feature_importance.png)
+
 - **Brand May Influence Repair Outcomes**: Examining repair success rates across brands provides insight into potential differences in repair outcomes. However,  brands with fewer observations may produce misleadingly high or low success rates. Considering both repair percentages and observation counts is important when interpreting results.
 - 
 - Include visualisations where appropriate
