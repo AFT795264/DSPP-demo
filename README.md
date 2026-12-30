@@ -13,25 +13,25 @@ Growing levels of global consumption and an economic system that encourages peop
 - **Results**: Analysis identified that the repairability of products, category, and brand are important predictors for repair success. The model achieved an accuracy of 78% and an ROC-AUC score of 0.82, demonstrating the models success at distinguishing between successful and unsuccessful repairs. These findings provide insight into the characteristics associated with successful product repairs and demonstrate the potential benefits of employing machine learning in issues around sustainability of consumer products. 
 
 ## Key Findings
-- **Repair Success can be predicted with an accuracy of 78%**: The model demonstrated the potential to predict repair outcomes with high accuracy. However, the 21% chance of a true positive should be highlighted here as this could lead to inefficiencies within businesses. 
-- ![Confusion Matrix](/images/Confusion_matrix.png)
+- **Repair Success can be predicted with an accuracy of 78%**: The model demonstrated the potential to predict repair outcomes with high accuracy. However, the 21% chance of a true positive should be highlighted here as this could lead to inefficiencies within businesses incorrectly identifying products as successful repairs. 
+- ![Confusion Matrix](/images/Confusion_Matrix.png)
 
-- **Strong relationship between repairability and repair success**: Product repairability was investigated as a potential predictor of repair success. Understanding this relationship could provide valuable insights into the importance of 
+- **Strong relationship between repairability and repair success**: Product repairability was investigated as a potential predictor of repair success. Understanding this relationship could provide valuable insights into the importance of increasing the repairability of products. This could 
 - - ![Repairability](/images/Repairability.png)
 
 - **Brand May Influence Repair Outcomes**: Examining repair success rates across brands provides insight into potential differences in repair outcomes. However,  brands with fewer observations may produce misleadingly high or low success rates. Considering both repair percentages and observation counts is important when interpreting results.
 - ![Feature Importance](/images/repair_graph_feature_importance.png)
 
-- **Data Quality and Sampling Bias**: This project has highlighted data quality issues with open source repair cafe data. Specifically, the high-cardinality, lack of standardization, and high percentage of missing values 
+- **Data Quality**: This project has highlighted data quality issues with open source repair cafe data. Specifically, the high-cardinality, lack of standardization, and high percentage of missing values decreases the quality of the data that we have to work with. If this work was to be integrated operationally into businesses, data enrichment could prove integral for efficiency and decision making. 
 
 ## Business Impact
 - **Decision Making and Turnover**: Repair cafes could identify products with a high likelihood of successful repair. This could influence initial assessments of products and help businesses make more informed decisions whilst highlighting products that can be repaired which were otherwise not considered. 
 - **Efficiency**: Reduce time spent on unlikely repairs and redirect this focus to products which are likely to be repaired. This could potentially reduce operational costs.
  
 ## Future Work
-- 
+- Comparing the results against other predictive models for classification such as random forest could lead beneficial results with greater model accuracy. 
  
- ## Technical Details
+## Technical Details
 - **Languages**: Python.
 - **Libraries**: pandas, scikit-learn, numpy, seaborn, matplotlib.
 - **Tools**: Jupyter.
