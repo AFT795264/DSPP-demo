@@ -8,10 +8,9 @@ Growing levels of global consumption and an economic system that encourages peop
 
 - **Dataset**: Data was extracted from the RepairMonitor website which is a online tool that enables repair cafes to easily monitor received products and whether they were repaired or not. Extracted data was in the form of a single Microsoft worksheet. 
 
-- **Methods**: What techniques/algorithms were applied? Logistic regression was used to examine the relationships between product factors and the likelihood of repair.
-
+- **Methods**: Logistic regression was used to examine the relationships between product factors and the likelihood of repair.
   
-- **Results**: Analysis identified that the repairability of products, category, and brand are important predictors for repair success. The model achieved an accuracy of 78% and an ROC-AUC score of 0.82, demonstrating the models success at distinguishing between successful and unsuccessful repairs. 
+- **Results**: Analysis identified that the repairability of products, category, and brand are important predictors for repair success. The model achieved an accuracy of 78% and an ROC-AUC score of 0.82, demonstrating the models success at distinguishing between successful and unsuccessful repairs. These findings provide insight into the characteristics associated with successful product repairs and demonstrate
   
 ## Technical Details
 
@@ -33,6 +32,10 @@ Growing levels of global consumption and an economic system that encourages peop
 
 ## Key Findings
 - Summarise main insights
+- Strong relationship between repairability and repair success.
+-
+- Product repairability was investigated as a potential predictor of repair success. The analysis aimed to establish whether products considered easier to repair demonstrated a greater likelihood of successful repair outcomes. Understanding this relationship could provide valuable insights into the importance of repair-friendly product design.
+- 
 - Include visualisations where appropriate
 - Highlight business impact
  
