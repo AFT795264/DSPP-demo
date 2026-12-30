@@ -10,16 +10,32 @@ Growing levels of global consumption and an economic system that encourages peop
 
 - **Methods**: Logistic regression was used to examine the relationships between product factors and the likelihood of repair.
   
-- **Results**: Analysis identified that the repairability of products, category, and brand are important predictors for repair success. The model achieved an accuracy of 78% and an ROC-AUC score of 0.82, demonstrating the models success at distinguishing between successful and unsuccessful repairs. These findings provide insight into the characteristics associated with successful product repairs and demonstrate
-  
-## Technical Details
+- **Results**: Analysis identified that the repairability of products, category, and brand are important predictors for repair success. The model achieved an accuracy of 78% and an ROC-AUC score of 0.82, demonstrating the models success at distinguishing between successful and unsuccessful repairs. These findings provide insight into the characteristics associated with successful product repairs and demonstrate the potential benefits of employing machine learning in issues around sustainability of consumer products. 
 
+## Key Findings
+- **Strong relationship between repairability and repair success**: Product repairability was investigated as a potential predictor of repair success. The analysis aimed to establish whether products considered easier to repair demonstrated a greater likelihood of successful repair outcomes. Understanding this relationship could provide valuable insights into the importance of repair-friendly product design.
+
+- **Brand May Influence Repair Outcomes**: Examining repair success rates across brands provides insight into potential differences in repair outcomes. However,  brands with fewer observations may produce misleadingly high or low success rates. Considering both repair percentages and observation counts is important when interpreting results.
+- 
+- Include visualisations where appropriate
+
+## Business Impact
+- Repair businesses could identify products with a higher probability of successful repair.
+- Businesses could make more informed decisions about which repairs require additional resources.
+- Predictions could support initial assessments before repairs are attempted.
+
+For example, if your model predicts a 75% probability of successful repair, this information could help technicians assess the likelihood of success.
+ 
+## Future Work
+- Potential improvements
+- - Additional analyses to explore
+ 
+ ## Technical Details
 - **Languages**: Python.
 - **Libraries**: pandas, scikit-learn, numpy, seaborn, matplotlib.
 - **Tools**: Jupyter.
   
 ## Structure
-
 - `data/`: Contains datasets (with appropriate anonymisation)
 - `notebooks/`: Jupyter notebooks with analysis
 - `src/`: Python scripts for data processing
@@ -29,20 +45,4 @@ Growing levels of global consumption and an economic system that encourages peop
 1. Clone the repository
 2. Install dependencies: `pip install -r requirements.txt`
 3. Run the main notebook: `jupyter notebook analysis.ipynb`
-
-## Key Findings
-- Summarise main insights
-- Strong relationship between repairability and repair success.
--
-- Product repairability was investigated as a potential predictor of repair success. The analysis aimed to establish whether products considered easier to repair demonstrated a greater likelihood of successful repair outcomes. Understanding this relationship could provide valuable insights into the importance of repair-friendly product design.
-- 
-- Include visualisations where appropriate
-- Highlight business impact
- 
-## Future Work
-- Potential improvements
-- - Additional analyses to explore
-
-## Contact
-Your Name - [@your_linkedin](linkedin_url) - your.email@my.bpp.com
 
