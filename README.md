@@ -13,20 +13,19 @@ Growing levels of global consumption and an economic system that encourages peop
 - **Results**: Analysis identified that the repairability of products, category, and brand are important predictors for repair success. The model achieved an accuracy of 78% and an ROC-AUC score of 0.82, demonstrating the models success at distinguishing between successful and unsuccessful repairs. These findings provide insight into the characteristics associated with successful product repairs and demonstrate the potential benefits of employing machine learning in issues around sustainability of consumer products. 
 
 ## Key Findings
-- **Strong relationship between repairability and repair success**: Product repairability was investigated as a potential predictor of repair success. The analysis aimed to establish whether products considered easier to repair demonstrated a greater likelihood of successful repair outcomes. Understanding this relationship could provide valuable insights into the importance of repair-friendly product design.
+- **Repair Success can be predicted with an accuracy of 78%**: 
 
-- ![Graph](/images/repair_graph_feature_importance.png)
+
+
+- **Strong relationship between repairability and repair success**: Product repairability was investigated as a potential predictor of repair success. Understanding this relationship could provide valuable insights into the importance of o
 
 - **Brand May Influence Repair Outcomes**: Examining repair success rates across brands provides insight into potential differences in repair outcomes. However,  brands with fewer observations may produce misleadingly high or low success rates. Considering both repair percentages and observation counts is important when interpreting results.
+- ![Feature Importance](/images/repair_graph_feature_importance.png)
 - 
 - Include visualisations where appropriate
 
 ## Business Impact
-- Repair businesses could identify products with a higher probability of successful repair.
-- Businesses could make more informed decisions about which repairs require additional resources.
-- Predictions could support initial assessments before repairs are attempted.
-
-For example, if your model predicts a 75% probability of successful repair, this information could help technicians assess the likelihood of success.
+- **Business Impact**: Repair cafes could identify products with a high likelihood of successful repair. This could influence initial assessments of products and help businesses make more informed decisions. 
  
 ## Future Work
 - Potential improvements
